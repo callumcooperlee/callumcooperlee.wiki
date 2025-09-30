@@ -1,1 +1,2 @@
 - [Home](https://github.com/callumcooperlee/callumcooperlee/wiki)
+- [Design](https://github.com/callumcooperlee/callumcooperlee/wiki/Design)
